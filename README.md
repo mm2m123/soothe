@@ -1,51 +1,52 @@
-# Soothe - 你的情绪舒缓空间
+# Soothe - Your Emotional Sanctuary / 你的情绪舒缓空间
 
-感谢你选择使用 **Soothe**。这不仅是一个记录工具，更是一个陪伴你处理内耗、释放压力的私人角落。
-
----
-
-## 🍃 核心理念
-
-在 Soothe 中，我们相信情绪需要被流动地处理，而非机械地堆积。
-
-- **销毁 (Destroy)**：将那些让你焦虑、内耗、难受的瞬间写下来，然后彻底销毁。这不仅是数据的删除，更是一次心理上的释放与告别。
-- **珍藏 (Treasure)**：记录生活中的微光、善意与成就感。这些温暖的瞬间将被温柔保存，在黑暗时刻为你提供光亮。
+[English Below]
 
 ---
 
-## 🛠 技术支持 (Support)
+## 🍃 核心理念 / Concept
 
-如果您在使用过程中遇到任何问题，或对产品有改进建议，欢迎联系我。
+在 Soothe 中，我们相信情绪需要流动地处理，而非机械地堆积。
+In Soothe, we believe emotions should flow and be processed, rather than mechanically accumulated.
 
-### 常见问题 (FAQ)
-
-**Q: 我删除的内容还能找回吗？**
-A: “销毁”功能旨在帮助用户释放情绪，一旦执行，该条记录将从本地数据库彻底移除且不可撤销。
-
-**Q: 应用支持暗色模式吗？**
-A: 是的。Soothe 已深度适配 iOS 系统深色模式（Dark Mode），为您在夜间使用时提供最舒适、不刺眼的视觉体验。
-
-**Q: 数据会上传到服务器吗？**
-A: 不会。为了保护您的隐私，Soothe 的所有日记数据均默认存储在您的 iPhone 本地，我们不会收集或查阅您的个人文字。
-
-### 联系方式 (Contact)
-
-- **开发者**: 成成 (Zhang Yicheng)
-- **联系邮箱**: mm2m123@me.com
-- **反馈**: 欢迎通过 App Store 评价或邮件与我沟通，我会认真对待每一份反馈。
+- **销毁 (Destroy)**：写下焦虑与内耗，然后一键销毁。这不仅是数据的删除，更是一次心理上的告别。
+- **Destroy**: Write down your anxiety and internal friction, then destroy it with one tap. This is not just a deletion of data, but a psychological farewell.
+- **珍藏 (Treasure)**：记录生活中的微光与成就感。这些瞬间将被温柔封存，成为你对抗疲惫的能量。
+- **Treasure**: Record the glimmers and achievements in life. These moments will be gently preserved as energy to combat exhaustion.
 
 ---
 
-## 🔒 隐私政策 (Privacy Policy)
+## 🛠 技术支持 / Support
 
-**生效日期：2026年4月**
+### 常见问题 / FAQ
 
-Soothe 非常重视您的隐私。我们的隐私原则非常简单：
+**Q: 我删除的内容还能找回吗？ / Can I recover deleted content?**
+A: “销毁”是彻底且不可逆的，旨在帮助您真正放下过去。
+A: "Destroy" is complete and irreversible, designed to help you truly let go of the past.
 
-1. **数据本地化**：您的日记内容仅存储在设备本地，我们不设置服务器，也无法访问您的任何私密信息。
-2. **权限申请**：我们仅在必要时请求最少限度的权限（如通知权限），且仅用于提升您的使用体验。
-3. **无第三方追踪**：我们不会向任何第三方机构共享、出售您的个人数据，也不包含任何第三方广告追踪器。
+**Q: 数据会上传到服务器吗？ / Will my data be uploaded to a server?**
+A: 不会。Soothe 采用 100% 本地存储，我们无法查阅您的任何文字。
+A: No. Soothe uses 100% local storage. We have no access to any of your private text.
+
+### 联系方式 / Contact
+
+- **Developer**: 3KEC
+- **Email**: mm2m123@me.com
+
+---
+
+## 🔒 隐私政策 / Privacy Policy
+
+**生效日期：2026年4月 / Effective Date: April 2026**
+
+1. **隐私至上 (Privacy First)**: 您的日记内容仅存储在设备本地。
+   Your diary content is stored only on your device locally.
+2. **零追踪 (No Tracking)**: 我们不包含任何第三方广告或数据追踪器。
+   We do not include any third-party ads or data trackers.
+3. **权限使用 (Permissions)**: 我们仅请求必要的系统权限以提升体验。
+   We only request necessary system permissions to improve your experience.
 
 ---
 
 *“愿每一个被销毁的烦恼都化作尘埃，每一个被珍藏的瞬间都点亮未来。”*
+*"May every destroyed worry turn into dust, and every treasured moment light up the future."*
