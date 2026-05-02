@@ -1,52 +1,50 @@
-# Soothe - Your Emotional Sanctuary / 你的情绪舒缓空间
+# Soothe - Your Personal Sanctuary 🍃
 
-[English Below]
-
----
-
-## 🍃 核心理念 / Concept
-
-在 Soothe 中，我们相信情绪需要流动地处理，而非机械地堆积。
-In Soothe, we believe emotions should flow and be processed, rather than mechanically accumulated.
-
-- **销毁 (Destroy)**：写下焦虑与内耗，然后一键销毁。这不仅是数据的删除，更是一次心理上的告别。
-- **Destroy**: Write down your anxiety and internal friction, then destroy it with one tap. This is not just a deletion of data, but a psychological farewell.
-- **珍藏 (Treasure)**：记录生活中的微光与成就感。这些瞬间将被温柔封存，成为你对抗疲惫的能量。
-- **Treasure**: Record the glimmers and achievements in life. These moments will be gently preserved as energy to combat exhaustion.
+> **Release Version:** 1.1  
+> **Platform:** iOS / iPadOS  
+> **Status:** Live
 
 ---
 
-## 🛠 技术支持 / Support
+## 🌟 Overview / 概览
 
-### 常见问题 / FAQ
+**Soothe** is a minimalist emotional well-being application built with SwiftUI. It focuses on the art of "releasing" rather than just "recording." In V1.1, we've integrated seamless cloud synchronization and a reimagined interactive console.
 
-**Q: 我删除的内容还能找回吗？ / Can I recover deleted content?**
-A: “销毁”是彻底且不可逆的，旨在帮助您真正放下过去。
-A: "Destroy" is complete and irreversible, designed to help you truly let go of the past.
-
-**Q: 数据会上传到服务器吗？ / Will my data be uploaded to a server?**
-A: 不会。Soothe 采用 100% 本地存储，我们无法查阅您的任何文字。
-A: No. Soothe uses 100% local storage. We have no access to any of your private text.
-
-### 联系方式 / Contact
-
-- **Developer**: 3KEC
-- **Email**: mm2m123@me.com
+**Soothe** 是一款使用 SwiftUI 构建的极简情绪疗愈应用。它关注“释放”而非仅仅是“记录”。在 V1.1 版本中，我们集成了无缝的云端同步功能，并重新构思了交互控制台。
 
 ---
 
-## 🔒 隐私政策 / Privacy Policy
+## ✨ Key Features / 核心功能
 
-**生效日期：2026年4月 / Effective Date: April 2026**
+### 1. Twin-Star Console / 双子星控制台
+A floating, minimalist dual-circle interface that separates "Entry" and "Action." It provides a weightless, intuitive user experience.
+一种悬浮的、极简的双圆交互界面，将“进入”与“操作”分离，提供轻盈且直观的用户体验。
 
-1. **隐私至上 (Privacy First)**: 您的日记内容仅存储在设备本地。
-   Your diary content is stored only on your device locally.
-2. **零追踪 (No Tracking)**: 我们不包含任何第三方广告或数据追踪器。
-   We do not include any third-party ads or data trackers.
-3. **权限使用 (Permissions)**: 我们仅请求必要的系统权限以提升体验。
-   We only request necessary system permissions to improve your experience.
+### 2. iCloud Sync / iCloud 全球同步
+Powered by SwiftData and CloudKit. Your mood entries are securely synced across your iPhone and iPad automatically.
+由 SwiftData 和 CloudKit 驱动。您的情绪记录将在 iPhone 和 iPad 之间自动安全同步。
+
+### 3. Mood Trends / 情绪看板
+Visualize your emotional journey. Understand your patterns through elegant, data-driven dashboards.
+可视化您的情绪旅程。通过优雅的数据看板，洞察您的心情规律。
+
+### 4. Immersion Themes / 沉浸式主题
+Toggle between **Nature Green** and **Arctic Blue**. Every color is semantically optimized for accessibility and aesthetic pleasure.
+在 **万物生长 (Nature Green)** 与 **北冰洋 (Arctic Blue)** 之间切换。每种颜色都经过语义化优化，兼顾易用性与审美愉悦。
 
 ---
 
-*“愿每一个被销毁的烦恼都化作尘埃，每一个被珍藏的瞬间都点亮未来。”*
-*"May every destroyed worry turn into dust, and every treasured moment light up the future."*
+## 🛠️ Technical Stack / 技术栈
+
+- **Language:** Swift 6.0
+- **Framework:** SwiftUI
+- **Storage:** SwiftData + CloudKit
+- **Design:** Semantic Color System (SootheTheme)
+- **Compatibility:** Optimized for iOS 17.0+ and iPadOS
+
+---
+
+## 🕊️ A Message from Developer / 开发者寄语
+
+"Life is loud, Soothe is quiet. I hope this app becomes a tiny space where you can breathe freely." 
+“生活很吵，Soothe 很静。我希望这个 App 能成为一个让你自由呼吸的小小空间。”
